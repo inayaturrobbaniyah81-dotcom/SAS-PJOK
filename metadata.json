@@ -1,0 +1,8 @@
+{
+  "name": "SAS PJOK",
+  "description": "SAS PJOK",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
